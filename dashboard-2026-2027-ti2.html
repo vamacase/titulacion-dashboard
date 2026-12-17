@@ -79,15 +79,15 @@ function compactLabel(value) {
 <body>
 <header>
   <h1>Dashboard Titulacion FAU-UG</h1>
-  <div class="meta">Periodo: 2026 - 2027 TI2 &nbsp;|&nbsp; Semana 9 &nbsp;|&nbsp; Actualizado: 12/12/2026 12:39</div>
+  <div class="meta">Periodo: 2026 - 2027 TI2 &nbsp;|&nbsp; Semana 10 &nbsp;|&nbsp; Actualizado: 16/12/2026 22:10</div>
 </header>
 <nav><a href="#kpis">Resumen</a><a href="#pendientes">Pendientes</a><a href="#retraso">Avance</a><a href="#baja">Baja asistencia</a><a href="#notas">Notas</a><a href="#retiros">Retiros</a></nav>
-<main><div class="filter-bar"><label for="filtro-carrera">Carrera</label><select id="filtro-carrera"><option value="todas">Todas las carreras</option><option value="c1">ARQUITECTURA (SEMESTRAL)</option><option value="c2">ARQUITECTURA-2018</option></select></div><div class="dashboard-panel" data-scope="todas"><section id="kpis"><h2>Resumen ejecutivo</h2><div class="kpi-grid"><div class="kpi-card" style="border-top:4px solid #2563eb"><div class="kpi-value" style="color:#2563eb">116</div><div class="kpi-label">Estudiantes activos</div><div class="kpi-sub">de 117 matriculados</div></div><div class="kpi-card" style="border-top:4px solid #6b7280"><div class="kpi-value" style="color:#6b7280">1</div><div class="kpi-label">Retirados voluntarios</div><div class="kpi-sub">1% de matriculados</div></div><div class="kpi-card" style="border-top:4px solid #dc2626"><div class="kpi-value" style="color:#dc2626">0</div><div class="kpi-label">Sin asistencia registrada</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #ea580c"><div class="kpi-value" style="color:#ea580c">116</div><div class="kpi-label">Asistencia critica &lt;70%</div><div class="kpi-sub">100% de activos</div></div><div class="kpi-card" style="border-top:4px solid #d97706"><div class="kpi-value" style="color:#d97706">0</div><div class="kpi-label">Asistencia en riesgo 70-80%</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #7c3aed"><div class="kpi-value" style="color:#7c3aed">9</div><div class="kpi-label">Semana del periodo</div></div></div></section>
+<main><div class="filter-bar"><label for="filtro-carrera">Carrera</label><select id="filtro-carrera"><option value="todas">Todas las carreras</option><option value="c1">ARQUITECTURA (SEMESTRAL)</option><option value="c2">ARQUITECTURA-2018</option></select></div><div class="dashboard-panel" data-scope="todas"><section id="kpis"><h2>Resumen ejecutivo</h2><div class="kpi-grid"><div class="kpi-card" style="border-top:4px solid #2563eb"><div class="kpi-value" style="color:#2563eb">116</div><div class="kpi-label">Estudiantes activos</div><div class="kpi-sub">de 117 matriculados</div></div><div class="kpi-card" style="border-top:4px solid #6b7280"><div class="kpi-value" style="color:#6b7280">1</div><div class="kpi-label">Retirados voluntarios</div><div class="kpi-sub">1% de matriculados</div></div><div class="kpi-card" style="border-top:4px solid #dc2626"><div class="kpi-value" style="color:#dc2626">0</div><div class="kpi-label">Sin asistencia registrada</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #ea580c"><div class="kpi-value" style="color:#ea580c">116</div><div class="kpi-label">Asistencia critica &lt;70%</div><div class="kpi-sub">100% de activos</div></div><div class="kpi-card" style="border-top:4px solid #d97706"><div class="kpi-value" style="color:#d97706">0</div><div class="kpi-label">Asistencia en riesgo 70-80%</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #7c3aed"><div class="kpi-value" style="color:#7c3aed">10</div><div class="kpi-label">Semana del periodo</div></div></div></section>
 <section id="pendientes"><h2>Asistencia pendiente por tutor</h2><p class="ok">Sin pendientes.</p></section>
 <section id="retraso">
-<h2>Avance por docente frente a la semana 9
-  <span class="badge badge-warn">28 por debajo</span>
-  <span class="badge badge-ok">11 en la semana</span>
+<h2>Avance por docente frente a la semana 10
+  <span class="badge badge-warn">37 por debajo</span>
+  <span class="badge badge-ok">2 en la semana</span>
   <span class="badge badge-info">5 por arriba</span>
 </h2>
 <p class="kpi-sub">44 docentes. Valor = promedio de la ultima semana registrada de sus estudiantes. Naranja: por debajo de la semana actual; verde: en la semana; azul: registro por encima de la semana actual (revisar).</p>
@@ -100,12 +100,12 @@ function compactLabel(value) {
 new Chart(document.getElementById('chart-retraso'), {
   type: 'bar',
   data: {
-    labels: ["SEIS MENDOZA LUIS AMANDO", "BUSTAMANTE ALARCON WILLIAN FELIPE", "SANDOVAL BAQUERIZO BOLIVAR OMAR", "MORALES COBOS SUSY GREY", "ZAMBRANO GOMEZ JUAN CARLOS", "BRIONES MACIAS JUAN CARLOS", "BUÑAY CAMBA DANIEL ALEXANDER", "CARVAJAL BALLESTEROS ERIKA ELIZABETH", "CUENCA MARQUEZ CESAR ARTURO", "ECHEVERRIA MAGGI EDDIE EFRÉN", "FLORES BELTRAN PATRICIA KATHERINE", "FORERO FUENTES BORIS ANDREI", "GUERRERO FERRECCIO CARLOS AUGUSTO", "GUERRERO VALVERDE GABRIELA CRISTINA", "MITE HOLGUIN EVELYN RUTH", "MUÑOZ SALAZAR FRANS JHASMANY", "PAZMIÑO FRANCO CARLOS CRISTOBAL", "QUIMI BOHORQUEZ OSWALDO HENRY", "ROMERO JARA MARIA ISABEL", "SALTOS ESPINOZA LUIS ALFONSO", "SANCHEZ PADILLA MARIA LORENA", "SUCO VALLE CARLOS ANDRES", "TORRES ESPINOZA JUAN CARLOS", "VALENCIA AVELLAN DANIELA DEL ROSARIO", "VELEZ ASPIAZU EVA ESTHER", "YEPEZ QUINTANA MARIO WILLIAM", "BREVI MARTINEZ VALENTINA", "ARAUZ VILLAFUERTE JOFFRE FABIAN", "CAMPOVERDE RIVERA CINDY ESTHER", "CAMPOVERDE TABARA LAURA MARIEN", "DELGADO CRUZ AIMEE DEL ROCÍO", "GOMEZ LUGO EDMUNDO JAVIER", "ORTEGA ASTUDILLO ROSA LETICIA", "PALACIOS PORTES CARLOS", "PAZMIÑO SANTAMARIA MARIA FERNANDA", "PEREZ MATO DAISY DE LA CARIDAD", "SAAVEDRA ROBLES LILEANA CAROLINA", "VEGA VERDUGA JORGE ALBERTO", "VIDAL PIZARRO KATHERINE CUMANDA", "CHARA MOREIRA PEDRO NAPOLEÓN", "LUDEÑA ZERDA JORGE FRANKLIN", "VALENCIA ROBLES RICARDO ANDRES", "MORA ALVARADO ENRIQUE ALEJANDRO", "AGUIRRE DELEG JOSE ANDRES"],
+    labels: ["SEIS MENDOZA LUIS AMANDO", "SANDOVAL BAQUERIZO BOLIVAR OMAR", "BRIONES MACIAS JUAN CARLOS", "BUÑAY CAMBA DANIEL ALEXANDER", "CARVAJAL BALLESTEROS ERIKA ELIZABETH", "CUENCA MARQUEZ CESAR ARTURO", "ECHEVERRIA MAGGI EDDIE EFRÉN", "FLORES BELTRAN PATRICIA KATHERINE", "FORERO FUENTES BORIS ANDREI", "GUERRERO FERRECCIO CARLOS AUGUSTO", "GUERRERO VALVERDE GABRIELA CRISTINA", "MITE HOLGUIN EVELYN RUTH", "MORALES COBOS SUSY GREY", "MUÑOZ SALAZAR FRANS JHASMANY", "PAZMIÑO FRANCO CARLOS CRISTOBAL", "QUIMI BOHORQUEZ OSWALDO HENRY", "ROMERO JARA MARIA ISABEL", "SALTOS ESPINOZA LUIS ALFONSO", "SUCO VALLE CARLOS ANDRES", "VALENCIA AVELLAN DANIELA DEL ROSARIO", "YEPEZ QUINTANA MARIO WILLIAM", "BREVI MARTINEZ VALENTINA", "BUSTAMANTE ALARCON WILLIAN FELIPE", "CAMPOVERDE RIVERA CINDY ESTHER", "CAMPOVERDE TABARA LAURA MARIEN", "DELGADO CRUZ AIMEE DEL ROCÍO", "GOMEZ LUGO EDMUNDO JAVIER", "ORTEGA ASTUDILLO ROSA LETICIA", "PALACIOS PORTES CARLOS", "PAZMIÑO SANTAMARIA MARIA FERNANDA", "PEREZ MATO DAISY DE LA CARIDAD", "SAAVEDRA ROBLES LILEANA CAROLINA", "VEGA VERDUGA JORGE ALBERTO", "VIDAL PIZARRO KATHERINE CUMANDA", "ZAMBRANO GOMEZ JUAN CARLOS", "TORRES ESPINOZA JUAN CARLOS", "ARAUZ VILLAFUERTE JOFFRE FABIAN", "SANCHEZ PADILLA MARIA LORENA", "VELEZ ASPIAZU EVA ESTHER", "CHARA MOREIRA PEDRO NAPOLEÓN", "LUDEÑA ZERDA JORGE FRANKLIN", "VALENCIA ROBLES RICARDO ANDRES", "MORA ALVARADO ENRIQUE ALEJANDRO", "AGUIRRE DELEG JOSE ANDRES"],
     datasets: [{
       label: 'Ultima semana registrada',
-      data: [1, 5, 5, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8.5, 8.9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9.9, 11, 12, 12.2, 16],
-      backgroundColor: ["#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#2563eb", "#2563eb", "#2563eb", "#2563eb", "#2563eb"],
-      borderColor: ["#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#1d4ed8", "#1d4ed8", "#1d4ed8", "#1d4ed8", "#1d4ed8"],
+      data: [1, 5, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8.5, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9.7, 9.8, 10, 10, 10.8, 11, 12, 12.2, 16],
+      backgroundColor: ["#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#16a34a", "#16a34a", "#2563eb", "#2563eb", "#2563eb", "#2563eb", "#2563eb"],
+      borderColor: ["#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#15803d", "#15803d", "#1d4ed8", "#1d4ed8", "#1d4ed8", "#1d4ed8", "#1d4ed8"],
       borderWidth: 1,
       borderRadius: 3,
     }]
@@ -124,9 +124,9 @@ new Chart(document.getElementById('chart-retraso'), {
       annotation: {
         annotations: {
           lineaSemana: {
-            type: 'line', scaleID: 'x', value: 9,
+            type: 'line', scaleID: 'x', value: 10,
             borderColor: '#dc2626', borderWidth: 2, borderDash: [6,4],
-            label: { display: true, content: 'Semana actual: 9',
+            label: { display: true, content: 'Semana actual: 10',
                       position: 'end', color: '#dc2626', font: { size: 11 } }
           }
         }
@@ -203,7 +203,7 @@ new Chart(document.getElementById('chart-dist'), {
     labels: ["0-10", "10-20", "20-30", "30-40", "40-50", "50-60", "60-70", "70-80", "80-90", "90-100"],
     datasets: [{
       label: 'Estudiantes',
-      data: [2, 1, 4, 12, 37, 58, 2, 0, 0, 0],
+      data: [2, 1, 4, 9, 39, 58, 3, 0, 0, 0],
       backgroundColor: ctx => {
         const i = ctx.dataIndex;
         if (i < 7) return '#dc2626';
@@ -332,12 +332,12 @@ new Chart(document.getElementById('chart-dist'), {
 </div>
 <p class="hint">Estado "ANULADA" indica que la matricula del estudiante fue anulada: el retiro voluntario es efectivo y el estudiante ya no esta activo en el programa. Un estudiante puede tener varias ordenes (Individual + Grupal); se cuentan por cedula unica.</p>
 </section></div>
-<div class="dashboard-panel" data-scope="c1" hidden><section id="kpis"><h2>Resumen ejecutivo</h2><div class="kpi-grid"><div class="kpi-card" style="border-top:4px solid #2563eb"><div class="kpi-value" style="color:#2563eb">16</div><div class="kpi-label">Estudiantes activos</div></div><div class="kpi-card" style="border-top:4px solid #6b7280"><div class="kpi-value" style="color:#6b7280">0</div><div class="kpi-label">Retirados voluntarios</div></div><div class="kpi-card" style="border-top:4px solid #dc2626"><div class="kpi-value" style="color:#dc2626">0</div><div class="kpi-label">Sin asistencia registrada</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #ea580c"><div class="kpi-value" style="color:#ea580c">16</div><div class="kpi-label">Asistencia critica &lt;70%</div><div class="kpi-sub">100% de activos</div></div><div class="kpi-card" style="border-top:4px solid #d97706"><div class="kpi-value" style="color:#d97706">0</div><div class="kpi-label">Asistencia en riesgo 70-80%</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #7c3aed"><div class="kpi-value" style="color:#7c3aed">9</div><div class="kpi-label">Semana del periodo</div></div></div></section>
+<div class="dashboard-panel" data-scope="c1" hidden><section id="kpis"><h2>Resumen ejecutivo</h2><div class="kpi-grid"><div class="kpi-card" style="border-top:4px solid #2563eb"><div class="kpi-value" style="color:#2563eb">16</div><div class="kpi-label">Estudiantes activos</div></div><div class="kpi-card" style="border-top:4px solid #6b7280"><div class="kpi-value" style="color:#6b7280">0</div><div class="kpi-label">Retirados voluntarios</div></div><div class="kpi-card" style="border-top:4px solid #dc2626"><div class="kpi-value" style="color:#dc2626">0</div><div class="kpi-label">Sin asistencia registrada</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #ea580c"><div class="kpi-value" style="color:#ea580c">16</div><div class="kpi-label">Asistencia critica &lt;70%</div><div class="kpi-sub">100% de activos</div></div><div class="kpi-card" style="border-top:4px solid #d97706"><div class="kpi-value" style="color:#d97706">0</div><div class="kpi-label">Asistencia en riesgo 70-80%</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #7c3aed"><div class="kpi-value" style="color:#7c3aed">10</div><div class="kpi-label">Semana del periodo</div></div></div></section>
 <section id="pendientes"><h2>Asistencia pendiente por tutor</h2><p class="ok">Sin pendientes.</p></section>
 <section id="retraso">
-<h2>Avance por docente frente a la semana 9
-  <span class="badge badge-warn">8 por debajo</span>
-  <span class="badge badge-ok">3 en la semana</span>
+<h2>Avance por docente frente a la semana 10
+  <span class="badge badge-warn">11 por debajo</span>
+  <span class="badge badge-ok">0 en la semana</span>
   <span class="badge badge-info">1 por arriba</span>
 </h2>
 <p class="kpi-sub">12 docentes. Valor = promedio de la ultima semana registrada de sus estudiantes. Naranja: por debajo de la semana actual; verde: en la semana; azul: registro por encima de la semana actual (revisar).</p>
@@ -350,12 +350,12 @@ new Chart(document.getElementById('chart-dist'), {
 new Chart(document.getElementById('chart-retraso-c1'), {
   type: 'bar',
   data: {
-    labels: ["BUSTAMANTE ALARCON WILLIAN FELIPE", "MORALES COBOS SUSY GREY", "BRIONES MACIAS JUAN CARLOS", "ECHEVERRIA MAGGI EDDIE EFRÉN", "MITE HOLGUIN EVELYN RUTH", "MUÑOZ SALAZAR FRANS JHASMANY", "ROMERO JARA MARIA ISABEL", "SALTOS ESPINOZA LUIS ALFONSO", "CAMPOVERDE RIVERA CINDY ESTHER", "SAAVEDRA ROBLES LILEANA CAROLINA", "VIDAL PIZARRO KATHERINE CUMANDA", "MORA ALVARADO ENRIQUE ALEJANDRO"],
+    labels: ["BRIONES MACIAS JUAN CARLOS", "ECHEVERRIA MAGGI EDDIE EFRÉN", "MITE HOLGUIN EVELYN RUTH", "MORALES COBOS SUSY GREY", "MUÑOZ SALAZAR FRANS JHASMANY", "ROMERO JARA MARIA ISABEL", "SALTOS ESPINOZA LUIS ALFONSO", "BUSTAMANTE ALARCON WILLIAN FELIPE", "CAMPOVERDE RIVERA CINDY ESTHER", "SAAVEDRA ROBLES LILEANA CAROLINA", "VIDAL PIZARRO KATHERINE CUMANDA", "MORA ALVARADO ENRIQUE ALEJANDRO"],
     datasets: [{
       label: 'Ultima semana registrada',
-      data: [5, 7, 8, 8, 8, 8, 8, 8, 9, 9, 9, 13],
-      backgroundColor: ["#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#16a34a", "#16a34a", "#16a34a", "#2563eb"],
-      borderColor: ["#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#15803d", "#15803d", "#15803d", "#1d4ed8"],
+      data: [8, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 13],
+      backgroundColor: ["#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#2563eb"],
+      borderColor: ["#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#1d4ed8"],
       borderWidth: 1,
       borderRadius: 3,
     }]
@@ -374,9 +374,9 @@ new Chart(document.getElementById('chart-retraso-c1'), {
       annotation: {
         annotations: {
           lineaSemana: {
-            type: 'line', scaleID: 'x', value: 9,
+            type: 'line', scaleID: 'x', value: 10,
             borderColor: '#dc2626', borderWidth: 2, borderDash: [6,4],
-            label: { display: true, content: 'Semana actual: 9',
+            label: { display: true, content: 'Semana actual: 10',
                       position: 'end', color: '#dc2626', font: { size: 11 } }
           }
         }
@@ -569,12 +569,12 @@ new Chart(document.getElementById('chart-dist-c1'), {
   </script>
 </div></section>
 <section id="retiros"><h2>Retiros voluntarios</h2><p class="ok">Sin registros de retiro en el periodo.</p></section></div>
-<div class="dashboard-panel" data-scope="c2" hidden><section id="kpis"><h2>Resumen ejecutivo</h2><div class="kpi-grid"><div class="kpi-card" style="border-top:4px solid #2563eb"><div class="kpi-value" style="color:#2563eb">100</div><div class="kpi-label">Estudiantes activos</div><div class="kpi-sub">de 101 matriculados</div></div><div class="kpi-card" style="border-top:4px solid #6b7280"><div class="kpi-value" style="color:#6b7280">1</div><div class="kpi-label">Retirados voluntarios</div><div class="kpi-sub">1% de matriculados</div></div><div class="kpi-card" style="border-top:4px solid #dc2626"><div class="kpi-value" style="color:#dc2626">0</div><div class="kpi-label">Sin asistencia registrada</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #ea580c"><div class="kpi-value" style="color:#ea580c">100</div><div class="kpi-label">Asistencia critica &lt;70%</div><div class="kpi-sub">100% de activos</div></div><div class="kpi-card" style="border-top:4px solid #d97706"><div class="kpi-value" style="color:#d97706">0</div><div class="kpi-label">Asistencia en riesgo 70-80%</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #7c3aed"><div class="kpi-value" style="color:#7c3aed">9</div><div class="kpi-label">Semana del periodo</div></div></div></section>
+<div class="dashboard-panel" data-scope="c2" hidden><section id="kpis"><h2>Resumen ejecutivo</h2><div class="kpi-grid"><div class="kpi-card" style="border-top:4px solid #2563eb"><div class="kpi-value" style="color:#2563eb">100</div><div class="kpi-label">Estudiantes activos</div><div class="kpi-sub">de 101 matriculados</div></div><div class="kpi-card" style="border-top:4px solid #6b7280"><div class="kpi-value" style="color:#6b7280">1</div><div class="kpi-label">Retirados voluntarios</div><div class="kpi-sub">1% de matriculados</div></div><div class="kpi-card" style="border-top:4px solid #dc2626"><div class="kpi-value" style="color:#dc2626">0</div><div class="kpi-label">Sin asistencia registrada</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #ea580c"><div class="kpi-value" style="color:#ea580c">100</div><div class="kpi-label">Asistencia critica &lt;70%</div><div class="kpi-sub">100% de activos</div></div><div class="kpi-card" style="border-top:4px solid #d97706"><div class="kpi-value" style="color:#d97706">0</div><div class="kpi-label">Asistencia en riesgo 70-80%</div><div class="kpi-sub">0% de activos</div></div><div class="kpi-card" style="border-top:4px solid #7c3aed"><div class="kpi-value" style="color:#7c3aed">10</div><div class="kpi-label">Semana del periodo</div></div></div></section>
 <section id="pendientes"><h2>Asistencia pendiente por tutor</h2><p class="ok">Sin pendientes.</p></section>
 <section id="retraso">
-<h2>Avance por docente frente a la semana 9
-  <span class="badge badge-warn">23 por debajo</span>
-  <span class="badge badge-ok">10 en la semana</span>
+<h2>Avance por docente frente a la semana 10
+  <span class="badge badge-warn">31 por debajo</span>
+  <span class="badge badge-ok">2 en la semana</span>
   <span class="badge badge-info">5 por arriba</span>
 </h2>
 <p class="kpi-sub">38 docentes. Valor = promedio de la ultima semana registrada de sus estudiantes. Naranja: por debajo de la semana actual; verde: en la semana; azul: registro por encima de la semana actual (revisar).</p>
@@ -587,12 +587,12 @@ new Chart(document.getElementById('chart-dist-c1'), {
 new Chart(document.getElementById('chart-retraso-c2'), {
   type: 'bar',
   data: {
-    labels: ["SEIS MENDOZA LUIS AMANDO", "SANDOVAL BAQUERIZO BOLIVAR OMAR", "ZAMBRANO GOMEZ JUAN CARLOS", "BUÑAY CAMBA DANIEL ALEXANDER", "CARVAJAL BALLESTEROS ERIKA ELIZABETH", "CUENCA MARQUEZ CESAR ARTURO", "FLORES BELTRAN PATRICIA KATHERINE", "FORERO FUENTES BORIS ANDREI", "GUERRERO FERRECCIO CARLOS AUGUSTO", "GUERRERO VALVERDE GABRIELA CRISTINA", "MITE HOLGUIN EVELYN RUTH", "MUÑOZ SALAZAR FRANS JHASMANY", "PAZMIÑO FRANCO CARLOS CRISTOBAL", "QUIMI BOHORQUEZ OSWALDO HENRY", "SALTOS ESPINOZA LUIS ALFONSO", "SANCHEZ PADILLA MARIA LORENA", "SUCO VALLE CARLOS ANDRES", "TORRES ESPINOZA JUAN CARLOS", "VALENCIA AVELLAN DANIELA DEL ROSARIO", "VELEZ ASPIAZU EVA ESTHER", "YEPEZ QUINTANA MARIO WILLIAM", "BREVI MARTINEZ VALENTINA", "ARAUZ VILLAFUERTE JOFFRE FABIAN", "CAMPOVERDE TABARA LAURA MARIEN", "DELGADO CRUZ AIMEE DEL ROCÍO", "GOMEZ LUGO EDMUNDO JAVIER", "ORTEGA ASTUDILLO ROSA LETICIA", "PALACIOS PORTES CARLOS", "PAZMIÑO SANTAMARIA MARIA FERNANDA", "PEREZ MATO DAISY DE LA CARIDAD", "SAAVEDRA ROBLES LILEANA CAROLINA", "VEGA VERDUGA JORGE ALBERTO", "VIDAL PIZARRO KATHERINE CUMANDA", "CHARA MOREIRA PEDRO NAPOLEÓN", "LUDEÑA ZERDA JORGE FRANKLIN", "MORA ALVARADO ENRIQUE ALEJANDRO", "VALENCIA ROBLES RICARDO ANDRES", "AGUIRRE DELEG JOSE ANDRES"],
+    labels: ["SEIS MENDOZA LUIS AMANDO", "SANDOVAL BAQUERIZO BOLIVAR OMAR", "BUÑAY CAMBA DANIEL ALEXANDER", "CARVAJAL BALLESTEROS ERIKA ELIZABETH", "CUENCA MARQUEZ CESAR ARTURO", "FLORES BELTRAN PATRICIA KATHERINE", "FORERO FUENTES BORIS ANDREI", "GUERRERO FERRECCIO CARLOS AUGUSTO", "GUERRERO VALVERDE GABRIELA CRISTINA", "MITE HOLGUIN EVELYN RUTH", "MUÑOZ SALAZAR FRANS JHASMANY", "PAZMIÑO FRANCO CARLOS CRISTOBAL", "QUIMI BOHORQUEZ OSWALDO HENRY", "SALTOS ESPINOZA LUIS ALFONSO", "SUCO VALLE CARLOS ANDRES", "VALENCIA AVELLAN DANIELA DEL ROSARIO", "YEPEZ QUINTANA MARIO WILLIAM", "BREVI MARTINEZ VALENTINA", "CAMPOVERDE TABARA LAURA MARIEN", "DELGADO CRUZ AIMEE DEL ROCÍO", "GOMEZ LUGO EDMUNDO JAVIER", "ORTEGA ASTUDILLO ROSA LETICIA", "PALACIOS PORTES CARLOS", "PAZMIÑO SANTAMARIA MARIA FERNANDA", "PEREZ MATO DAISY DE LA CARIDAD", "SAAVEDRA ROBLES LILEANA CAROLINA", "VEGA VERDUGA JORGE ALBERTO", "VIDAL PIZARRO KATHERINE CUMANDA", "ZAMBRANO GOMEZ JUAN CARLOS", "TORRES ESPINOZA JUAN CARLOS", "ARAUZ VILLAFUERTE JOFFRE FABIAN", "SANCHEZ PADILLA MARIA LORENA", "VELEZ ASPIAZU EVA ESTHER", "CHARA MOREIRA PEDRO NAPOLEÓN", "LUDEÑA ZERDA JORGE FRANKLIN", "MORA ALVARADO ENRIQUE ALEJANDRO", "VALENCIA ROBLES RICARDO ANDRES", "AGUIRRE DELEG JOSE ANDRES"],
     datasets: [{
       label: 'Ultima semana registrada',
-      data: [1, 5, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8.5, 8.9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9.9, 11, 12, 12, 16],
-      backgroundColor: ["#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#16a34a", "#2563eb", "#2563eb", "#2563eb", "#2563eb", "#2563eb"],
-      borderColor: ["#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#15803d", "#1d4ed8", "#1d4ed8", "#1d4ed8", "#1d4ed8", "#1d4ed8"],
+      data: [1, 5, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8.5, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9.7, 9.8, 10, 10, 10.8, 11, 12, 12, 16],
+      backgroundColor: ["#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#f97316", "#16a34a", "#16a34a", "#2563eb", "#2563eb", "#2563eb", "#2563eb", "#2563eb"],
+      borderColor: ["#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#c2410c", "#15803d", "#15803d", "#1d4ed8", "#1d4ed8", "#1d4ed8", "#1d4ed8", "#1d4ed8"],
       borderWidth: 1,
       borderRadius: 3,
     }]
@@ -611,9 +611,9 @@ new Chart(document.getElementById('chart-retraso-c2'), {
       annotation: {
         annotations: {
           lineaSemana: {
-            type: 'line', scaleID: 'x', value: 9,
+            type: 'line', scaleID: 'x', value: 10,
             borderColor: '#dc2626', borderWidth: 2, borderDash: [6,4],
-            label: { display: true, content: 'Semana actual: 9',
+            label: { display: true, content: 'Semana actual: 10',
                       position: 'end', color: '#dc2626', font: { size: 11 } }
           }
         }
@@ -690,7 +690,7 @@ new Chart(document.getElementById('chart-dist-c2'), {
     labels: ["0-10", "10-20", "20-30", "30-40", "40-50", "50-60", "60-70", "70-80", "80-90", "90-100"],
     datasets: [{
       label: 'Estudiantes',
-      data: [1, 0, 3, 9, 36, 49, 2, 0, 0, 0],
+      data: [1, 0, 3, 6, 38, 49, 3, 0, 0, 0],
       backgroundColor: ctx => {
         const i = ctx.dataIndex;
         if (i < 7) return '#dc2626';
@@ -819,7 +819,7 @@ new Chart(document.getElementById('chart-dist-c2'), {
 </div>
 <p class="hint">Estado "ANULADA" indica que la matricula del estudiante fue anulada: el retiro voluntario es efectivo y el estudiante ya no esta activo en el programa. Un estudiante puede tener varias ordenes (Individual + Grupal); se cuentan por cedula unica.</p>
 </section></div></main>
-<footer>Generado automaticamente &middot; FAU-UG &middot; Ultima actualizacion 12/12/2026 12:39</footer>
+<footer>Generado automaticamente &middot; FAU-UG &middot; Ultima actualizacion 16/12/2026 22:10</footer>
 <script>
 document.getElementById('filtro-carrera').addEventListener('change', event => {
   document.querySelectorAll('.dashboard-panel').forEach(panel => {
